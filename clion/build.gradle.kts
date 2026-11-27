@@ -4,7 +4,7 @@ plugins {
 }
 
 kotlin {
-    jvmToolchain(21)
+    jvmToolchain(25)
 }
 
 repositories {
@@ -17,7 +17,7 @@ repositories {
 dependencies {
     intellijPlatform {
         val version = providers.gradleProperty("clionVersion")
-        bundledPlugins("com.intellij.clion", "com.intellij.clion.cmake")
+        bundledPlugins("com.intellij.clion", "com.intellij.cmake")
         clion(version) {
             useInstaller = !version.get().contains("EAP")
         }

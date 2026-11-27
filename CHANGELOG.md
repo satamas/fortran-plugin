@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [2026.2.0] - 2026-11-27
+
+Support for IntelliJ 2026.2
+
 ## [2026.1.0] - 2026-03-25
 
 Support for IntelliJ 2026.1
