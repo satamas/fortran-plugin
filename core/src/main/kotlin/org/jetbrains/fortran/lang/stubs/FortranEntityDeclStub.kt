@@ -18,15 +18,15 @@ class FortranEntityDeclStub(
         override fun deserialize(
             dataStream: StubInputStream,
             parentStub: StubElement<*>?
-        ): _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub =
-            _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub(
+        ): FortranEntityDeclStub =
+            FortranEntityDeclStub(
                 parentStub,
                 this,
                 dataStream.readName()?.string
             )
 
         override fun serialize(
-            stub: _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub,
+            stub: FortranEntityDeclStub,
             dataStream: StubOutputStream
         ) {
             with(dataStream) {
@@ -34,14 +34,14 @@ class FortranEntityDeclStub(
             }
         }
 
-        override fun createPsi(stub: _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub) =
+        override fun createPsi(stub: FortranEntityDeclStub) =
             psiCtor(stub, this)
 
         override fun createStub(psi: FortranEntityDecl, parentStub: StubElement<*>?) =
-            _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub(parentStub, this, psi.name)
+            FortranEntityDeclStub(parentStub, this, psi.name)
 
         override fun indexStub(
-            stub: _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub,
+            stub: FortranEntityDeclStub,
             sink: IndexSink
         ) {
             stub.name?.let {

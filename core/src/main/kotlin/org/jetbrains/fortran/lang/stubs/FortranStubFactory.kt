@@ -30,12 +30,12 @@ fun fortranStubFactory(name: String): FortranStubElementType<*, *> = when (name)
     "MP_SUBPROGRAM_STMT" -> FortranStatementStub.Type("MP_SUBPROGRAM_STMT", ::FortranMpSubprogramStmtImpl)
 
     // Entity Decl
-    "ENTITY_DECL" -> _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub.Type(
+    "ENTITY_DECL" -> FortranEntityDeclStub.Type(
         "ENTITY_DECL",
         ::FortranEntityDeclImpl
     )
 
-    "TYPE_DECL" -> _root_ide_package_.org.jetbrains.fortran.lang.stubs.FortranEntityDeclStub.Type(
+    "TYPE_DECL" -> FortranEntityDeclStub.Type(
         "TYPE_DECL",
         ::FortranTypeDeclImpl
     )
